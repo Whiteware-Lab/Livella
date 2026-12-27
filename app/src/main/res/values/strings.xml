@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Livella</string>
+    <string name="angle_label">Inclinazione</string>
+    <string name="angle_format">%1$.1f°</string>
+    <string name="axis_format">%1$+.1f°</string>
+    <string name="empty_angle">—</string>
+    <string name="axis_horizontal">Destra / sinistra</string>
+    <string name="axis_vertical">Alto / basso</string>
+    <string name="status_waiting">Lettura del sensore…</string>
+    <string name="status_missing">Accelerometro non disponibile</string>
+    <string name="status_level">In piano</string>
+    <string name="status_tilted">Fuori piano</string>
+    <string name="surface_hint">Appoggia il telefono sulla superficie da misurare.</string>
+    <string name="update_title">Aggiornamento disponibile</string>
+    <string name="update_message">Livella %1$s è disponibile. Vuoi aprire la pagina per scaricare l’APK?</string>
+    <string name="update_later">Più tardi</string>
+    <string name="update_open">Apri download</string>
+    <string name="update_open_error">Impossibile aprire la pagina del download.</string>
+</resources>
